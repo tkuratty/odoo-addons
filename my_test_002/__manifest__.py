@@ -5,7 +5,7 @@
     'name': 'My Test 002',
     'description': """
         Save fields in Settings""",
-    'version': '14.0.1.0.0',
+    'version': '20.0.1.0.0',
     'license': 'AGPL-3',
     'author': 'Ratty123',
     'depends': [
